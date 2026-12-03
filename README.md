@@ -4,7 +4,7 @@ Study Buddy is a patient learning coach. Ask it to explain a topic from the basi
 
 ## Run Study Buddy
 
-This project was scaffolded with [eve](https://eve.dev/). It needs Node.js 26 and access to an AI model. Eve can use credentials you already have or guide you through `/login` in its terminal chat.
+This project was scaffolded with [eve](https://eve.dev/). It needs Node.js 24 or newer and access to an AI model. Eve can use credentials you already have or guide you through `/login` in its terminal chat.
 
 From this folder, run:
 
