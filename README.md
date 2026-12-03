@@ -4,7 +4,7 @@ Study Buddy is a patient learning coach. Ask it to explain a topic from the basi
 
 ## Run Study Buddy
 
-This project was scaffolded with [eve](https://eve.dev/). It needs Node.js 24 or newer and access to an AI model. Eve can use credentials you already have or guide you through `/login` in its terminal chat.
+This project was scaffolded with [eve](https://eve.dev/). It needs Node.js 24 or newer and a ChatGPT subscription login. This local-only setup uses Eve's ChatGPT model helper instead of Vercel AI Gateway, so it does not require adding a card to Gateway.
 
 From this folder, run:
 
@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-The first command downloads the project libraries. The second opens the agent chat. The terminal needs to stay open while you use the agent.
+The first command downloads the project libraries. The second opens the agent chat. If Eve asks you to sign in, run `/login` and choose the ChatGPT option. The terminal needs to stay open while you use the agent.
 
 ## The simple picture
 
