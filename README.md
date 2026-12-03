@@ -1,6 +1,19 @@
 # Study Buddy AI Agent
 
-Study Buddy is a patient learning coach. Ask it to explain a topic from the basics, quiz you one question at a time, calculate a problem, or remember a study goal you explicitly ask it to save.
+Study Buddy is a patient learning coach. Ask it about a topic, get a plain-English explanation from the basics, and practise with one quiz question at a time.
+
+## Open the website locally
+
+1. Install Node.js 24 or newer.
+2. In this project folder, run `npm install`.
+3. Run `npm run dev:web`.
+4. Open `http://localhost:3000` in your browser.
+
+The website talks to the Eve agent in this same project. The first run may ask you to sign in to the ChatGPT model used by the agent. `npm run dev` still opens the terminal chat.
+
+The web chat is configured for local development. Before deploying it publicly, replace `placeholderAuth()` in `agent/channels/eve.ts` with real sign-in protection or intentionally configure a public demo.
+
+Ask it to explain a topic from the basics, quiz you one question at a time, calculate a problem, or remember a study goal you explicitly ask it to save.
 
 ## Run Study Buddy
 
